@@ -2,80 +2,92 @@
 
 # 👋 Hi, I'm Darshan Joshi
 
-### 💻 Full Stack Developer | Laravel | Java | Spring Boot | Python
+### 🚀 Full Stack Developer | Laravel • Java • Spring Boot • Python
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Laravel+Developer;Java+%7C+Spring+Boot;Python+Developer;REST+API+Developer;Open+Source+Enthusiast" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Laravel+Developer;Java+%7C+Spring+Boot;Python+Developer;REST+API+Developer;Grafana+%7C+Prometheus+%7C+OpenTelemetry;Docker+%7C+Kubernetes;Always+Learning+New+Technologies" />
 
-<p>
-  <a href="https://github.com/joshidarshan">
-    <img src="https://img.shields.io/github/followers/joshidarshan?label=Followers&style=for-the-badge">
-  </a>
-  <a href="https://github.com/joshidarshan">
-    <img src="https://img.shields.io/github/stars/joshidarshan?affiliations=OWNER&style=for-the-badge">
-  </a>
-</p>
+<br>
+
+<a href="https://github.com/joshidarshan">
+<img src="https://img.shields.io/github/followers/joshidarshan?style=for-the-badge&logo=github&label=Followers"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=joshidarshan&style=for-the-badge&color=blue"/>
 
 </div>
 
 ---
 
-# 🚀 About Me
+# 💫 About Me
 
-- 💼 Full Stack Developer
-- 🌱 Learning **Spring Boot, Python & DevOps**
-- ⚡ Building scalable REST APIs
-- 📊 Interested in Monitoring & Observability
-- ❤️ Love Clean Code & Open Source
+💼 Full Stack Developer
 
+🚀 Passionate about building scalable web applications
+
+⚡ Experienced in Laravel, Java, Spring Boot & Python
 ---
 
-# 🛠 Tech Stack
+# 🚀 Tech Stack
 
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=laravel,php,java,spring,python,nodejs" />
-</p>
-
-### Frontend
+## 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,jquery,bootstrap,react" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-</p>
-
-### DevOps & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,nginx,aws" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,postman,idea,figma" />
+<img src="https://skillicons.dev/icons?i=php,java,python,javascript,html,css"/>
 </p>
 
 ---
 
-# 📊 GitHub Stats
+## ⚙️ Frameworks
+
+<p>
+<img src="https://skillicons.dev/icons?i=laravel,springboot,bootstrap,react,nodejs"/>
+</p>
+
+---
+
+## 🗄 Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb"/>
+</p>
+
+---
+
+## 🛠 Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,postman,idea"/>
+</p>
+
+---
+
+# 📊 GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=joshidarshan&show_icons=true&theme=github_dark"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=joshidarshan&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=joshidarshan&theme=github-dark"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshidarshan&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
+---
+
+# 🔥 GitHub Streak
+
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshidarshan&layout=compact&theme=github_dark"/>
+<img src="https://streak-stats.demolab.com?user=joshidarshan&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshidarshan&theme=github-compact"/>
 
 </p>
 
@@ -85,17 +97,7 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=joshidarshan&theme=algolia&row=1&column=6"/>
-
-</p>
-
----
-
-# 📈 Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshidarshan&theme=github-dark"/>
+<img src="https://github-profile-trophy.vercel.app/?username=joshidarshan&theme=algolia&row=1&column=6&margin-w=15"/>
 
 </p>
 
@@ -103,25 +105,25 @@
 
 # 🎯 Current Focus
 
-- 🚀 Laravel 13
-- ☕ Java & Spring Boot
-- 🐍 Python
-- 📊 Grafana & Prometheus
-- 🔥 OpenTelemetry
-- 🐳 Docker
-- ☁️ AWS
+✅ Laravel 12 & Laravel 13
+
+✅ Java & Spring Boot
+
+✅ Python Automation
+
+✅ REST API Development
 
 ---
 
 # 🌐 Connect With Me
 
-<p>
+<p align="center">
 
 <a href="https://github.com/joshidarshan">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://linkedin.com/in/joshidarshan">
+<a href="https://www.linkedin.com/in/darshanjoshi-/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
@@ -137,6 +139,6 @@
 
 ### ⭐ Thanks for visiting my profile!
 
-![](https://komarev.com/ghpvc/?username=joshidarshan&style=for-the-badge)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0D1117,100:58A6FF&section=footer"/>
 
 </div>
