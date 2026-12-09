@@ -1,144 +1,82 @@
 <div align="center">
 
-# 👋 Hi, I'm Darshan Joshi
+# Hi, I'm Darshan Joshi 👋
 
-### 🚀 Full Stack Developer | Laravel • Java • Spring Boot • Python
+### Full Stack Developer | Laravel · Spring Boot · Python · AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Laravel+Developer;Java+%7C+Spring+Boot;Python+Developer;REST+API+Developer;Grafana+%7C+Prometheus+%7C+OpenTelemetry;Docker+%7C+Kubernetes;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=780&lines=Building+scalable+web+applications;Developing+full-stack+SaaS+products;Laravel+%7C+Spring+Boot+%7C+Python;Always+learning+and+building" alt="Full Stack Developer; building scalable web applications; Laravel, Spring Boot, and Python" />
 
-<br>
+<br />
 
-<a href="https://github.com/joshidarshan">
-<img src="https://img.shields.io/github/followers/joshidarshan?style=for-the-badge&logo=github&label=Followers"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=joshidarshan&style=for-the-badge&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=joshidarshan&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://github.com/joshidarshan"><img src="https://img.shields.io/github/followers/joshidarshan?style=for-the-badge&logo=github&color=58A6FF&label=FOLLOWERS" alt="GitHub followers" /></a>
 
 </div>
 
 ---
 
-# 💫 About Me
+## About Me
 
-💼 Full Stack Developer
+I'm a full stack developer passionate about building useful, scalable web applications and SaaS products. I work across backend services, APIs, and modern web development, with a focus on Laravel, Java and Spring Boot, and Python. I'm also exploring AI-powered software development.
 
-🚀 Passionate about building scalable web applications
+## Tech Stack
 
-⚡ Experienced in Laravel, Java, Spring Boot & Python
----
-
-# 🚀 Tech Stack
-
-## 👨‍💻 Languages
+**Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,java,python,javascript,html,css"/>
+<img src="https://skillicons.dev/icons?i=php,java,python,javascript,html,css" alt="PHP, Java, Python, JavaScript, HTML, and CSS" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
----
-
-## ⚙️ Frameworks
+**Frameworks & Runtime**
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,springboot,bootstrap,react,nodejs"/>
+<img src="https://skillicons.dev/icons?i=laravel,springboot,nodejs,nextjs,fastapi,react" alt="Laravel, Spring Boot, Node.js, Next.js, FastAPI, and React" />
 </p>
 
----
-
-## 🗄 Database
+**Databases & Backend Services**
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,firebase" alt="MySQL, PostgreSQL, and Firebase" />
 </p>
 
----
-
-## 🛠 Tools
+**Tools**
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,postman,idea"/>
+<img src="https://skillicons.dev/icons?i=pycharm,idea,postman,git,docker" alt="PyCharm, IntelliJ IDEA, Postman, Git, and Docker" />
+<img src="https://img.shields.io/badge/Claude-AI%20assistant-D97757?style=for-the-badge" alt="Claude" />
+<img src="https://img.shields.io/badge/Google%20Antigravity-IDE-4285F4?style=for-the-badge" alt="Google Antigravity" />
 </p>
 
----
+## Education
 
-# 📊 GitHub Statistics
+**BCA · MCA**
 
-<p align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=joshidarshan&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshidarshan&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=joshidarshan&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshidarshan&theme=github-compact"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=joshidarshan&theme=algolia&row=1&column=6&margin-w=15"/>
-
-</p>
-
----
-
-# 🎯 Current Focus
-
-✅ Laravel 12 & Laravel 13
-
-✅ Java & Spring Boot
-
-✅ Python Automation
-
-✅ REST API Development
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/joshidarshan">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/darshanjoshi-/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:darshanjoshi537@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-</p>
-
----
+## GitHub
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=joshidarshan&show_icons=true&theme=github_dark&hide_border=true" alt="Darshan's GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshidarshan&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0D1117,100:58A6FF&section=footer"/>
+<br />
+
+<img src="https://streak-stats.demolab.com?user=joshidarshan&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## Connect
+
+<p>
+<a href="https://www.linkedin.com/in/darshanjoshi-/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="mailto:darshanjoshi537@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Darshan" /></a>
+<a href="https://github.com/joshidarshan"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+</p>
+
+<div align="center">
+
+### Thanks for visiting my profile! ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0D1117,100:58A6FF&section=footer" alt="Blue wave footer" />
 
 </div>
